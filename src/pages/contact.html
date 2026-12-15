@@ -1,0 +1,120 @@
+<section class="hero hero--inner">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Contact us</span>
+      <h1>Contact Affisys Services: Let’s Talk About Your Operations</h1>
+      <p class="lead">Whether you want to hand over legal administration, streamline back-office workflows, launch a high-converting website or automate IT processes, our team is ready to help.</p>
+      {{ctas:Send an Enquiry|#enquiry}}
+    </div>
+    {{art:chat:contact}}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Two ways to connect</span>
+      <h2>Choose How You’d Like to Get Started</h2>
+      <p class="answer">Book a call if you would like to talk it through, or send an enquiry if you prefer to write first.</p>
+    </div>
+    <div class="options">
+      <div id="book">
+        <span class="option-label">Option A</span>
+        <h3 class="h2-ish">Book a 20-minute discovery call</h3>
+        <p>Ideal if you want to discuss your bottlenecks, explore dedicated FTE or project models and receive a tailored roadmap.</p>
+        <p><strong>On the call we will cover:</strong></p>
+        <ul class="check-list">
+          <li>A quick review of your workflows, software and pain points</li>
+          <li>How client-led task training and SOP governance work in practice</li>
+          <li>Engagement models, timelines and indicative savings</li>
+        </ul>
+        <p class="call-facts">{{svg:clock}} 20 minutes &nbsp; {{svg:calendar}} At your preferred time</p>
+        <p class="muted">We will be glad to connect and discuss your requirement at your preferred time.</p>
+        <div class="booking-embed">
+          <div>
+            <p><strong>Booking calendar</strong></p>
+            <p>Pick a time in our Microsoft Bookings calendar. Times are shown in your own time zone.</p>
+            <div class="btn-row" style="justify-content:center">{{bookbtn:Open the Booking Calendar}}<a class="btn btn--secondary btn--sm" href="#enquiry">Request a call time instead</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="enquiry">
+        <form class="form-card" data-validate data-event="enquiry_submitted" data-endpoint-key="enquiryEndpoint" data-success="/thank-you/" method="post" novalidate aria-labelledby="enquiry-h">
+          <span class="option-label">Option B</span>
+          <h3 id="enquiry-h" class="h2-ish">Send us an enquiry</h3>
+          <p>Prefer to write first? Complete the form and a specialist will reply within one business day.</p>
+          <input type="hidden" name="form_type" value="enquiry"><div class="hp-field" aria-hidden="true"><label for="f-website">Leave this empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <input type="hidden" name="page_url"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="timestamp">
+          <div class="form-grid">
+            <div class="field"><label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required><p class="field-error" aria-live="polite"></p></div>
+            <div class="field"><label for="f-email">Email <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="field-error" aria-live="polite"></p></div>
+            <div class="field"><label for="f-company">Company or firm name <span class="req" aria-hidden="true">*</span></label><input id="f-company" name="company" type="text" autocomplete="organization" required><p class="field-error" aria-live="polite"></p></div>
+            <div class="field"><label for="f-phone">Phone number with country code <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+44"><p class="field-error" aria-live="polite"></p></div>
+            <div class="field full"><label for="f-msg">How can we help?</label><textarea id="f-msg" name="message" aria-describedby="f-msg-hint"></textarea><p class="field-hint" id="f-msg-hint">Project details, current tools or CMS, or any questions.</p></div>
+          </div>
+          <p class="form-privacy">By sending this form you agree that we may use your details to reply to your enquiry, as set out in our <a href="/privacy-policy/">Privacy Policy</a>.</p>
+          <button class="btn btn--primary" type="submit" data-label="Send Enquiry">Send Enquiry {{svg:arrow}}</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--mist" id="direct">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow">Direct contact details</span>
+      <h2>Reach Our Team Directly</h2>
+    </div>
+    <div class="direct-grid">
+      <a class="direct-card reveal" href="mailto:{{site:emailSales}}">{{icon:mail:lg-anim}}<strong>Email</strong><span class="direct-link">{{site:emailSales}}</span><span class="direct-cta">Send us an email {{svg:arrow}}</span></a>
+      <div class="direct-card reveal">{{icon:phone:lg-anim}}<strong>Phone</strong><span>India <a href="tel:{{site:phoneIn}}">{{site:phoneInDisplay}}</a></span><span>UK <a href="tel:{{site:phoneUk}}">{{site:phoneUkDisplay}}</a></span></div>
+      <a class="direct-card reveal" href="https://wa.me/{{site:whatsapp}}" rel="noopener" target="_blank"><span class="icon icon--lg icon--anim icon--wa">{{svg:whatsapp}}</span><strong>WhatsApp</strong><span class="direct-link">{{site:whatsappDisplay}}</span><span class="direct-cta">Chat on WhatsApp {{svg:arrow}}</span></a>
+    </div>
+    <div class="address-map reveal">
+      <div class="address-card">
+        {{icon:pin:lg-anim}}
+        <h3>Our office</h3>
+        <p>Affisys Services Private Limited,<br>Office No. 305, Third Floor, Centenary Building,<br>306/1, 1st Main Road, Chamrajpet,<br>Bengaluru, Karnataka 560018, India</p>
+        <div class="follow">
+          <p><strong>Follow us</strong> for updates and insights:</p>
+          {{socials}}
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m2!2m1!1sAffisys+Services+Private+Limited,+306/1+1st+Main+Road,+Chamrajpet,+Bengaluru+560018" title="Map showing Affisys Services, Chamrajpet, Bengaluru" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQs</span>
+      <h2>Getting Started: Frequently Asked Questions</h2>
+    </div>
+    <div class="accordion" data-single-open>
+      <details class="faq" name="faq">
+        <summary>Is there any obligation from the discovery call?</summary>
+        <div class="panel"><p>No. The 20-minute call carries no obligation and is designed to help you judge whether outsourcing or automation makes practical and financial sense for your business.</p></div>
+      </details>
+      <details class="faq" name="faq">
+        <summary>Can we sign an NDA before sharing details?</summary>
+        <div class="panel"><p>Yes. If you need an NDA before discussing internal processes, tell us in the form or on the call and we will sign one first.</p></div>
+      </details>
+      <details class="faq" name="faq">
+        <summary>How quickly can we start once we decide to go ahead?</summary>
+        <div class="panel"><p>Depending on the role and the complexity of your SOPs, dedicated specialists can typically be onboarded, trained and working live within 7 to 14 business days.</p></div>
+      </details>
+      <details class="faq" name="faq">
+        <summary>Do you support small practices as well as larger organisations?</summary>
+        <div class="panel"><p>Yes. Whether you are a boutique law firm that needs one dedicated conveyancing assistant, a growing SME that needs a website and SEO retainer, or an enterprise scaling a multi-function BPO and IT team, our models scale to fit.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+{{banner:Ready to Reclaim Your Team’s Time?|Choose a 20-minute slot that suits you and take the first step towards leaner, smarter operations.|Book a Discovery Call}}
